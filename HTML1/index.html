@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Advaith Kannan | Links</title>
+  <style>
+:root {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #f4f2ff;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(circle at top, rgba(119, 23, 212, 0.28), transparent 18%),
+    linear-gradient(180deg, #05040b 0%, #0c0820 48%, #120027 100%);
+}
+
+.container {
+  width: min(100%, 420px);
+  padding: 32px;
+  text-align: center;
+  background: rgba(10, 7, 28, 0.94);
+  border-radius: 28px;
+  border: 1px solid rgba(148, 71, 255, 0.16);
+  box-shadow: 0 24px 60px rgba(73, 11, 152, 0.35);
+  backdrop-filter: blur(12px);
+}
+
+.profile-pic {
+  width: 128px;
+  height: 128px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin: 0 auto 24px;
+  display: block;
+  border: 4px solid rgba(255, 59, 236, 0.85);
+  box-shadow: 0 0 24px rgba(255, 59, 236, 0.25);
+}
+
+h1 {
+  margin: 0 0 12px;
+  font-size: 2rem;
+  letter-spacing: -0.04em;
+  color: #f7f3ff;
+  text-shadow: 0 0 18px rgba(214, 83, 255, 0.35);
+}
+
+p {
+  margin: 0 0 28px;
+  line-height: 1.75;
+  color: #c8b8ff;
+}
+
+.links {
+  display: grid;
+  gap: 14px;
+}
+
+.link-card {
+  padding: 16px 18px;
+  border-radius: 18px;
+  background: rgba(18, 10, 35, 0.94);
+  text-align: left;
+  font-weight: 600;
+  color: #f4f2ff;
+  word-break: break-word;
+  border: 1px solid rgba(115, 20, 217, 0.16);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.04);
+}
+
+.link-card span {
+  display: block;
+  color: #9d7bf0;
+  margin-bottom: 6px;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+}
+
+.link-card a,
+.link-card button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+  min-height: 52px;
+  padding: 14px 18px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #8b40ff 0%, #42d6ff 100%);
+  color: #05020e;
+  text-decoration: none;
+  font-weight: 700;
+  line-height: 1;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease, filter 0.25s ease;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 12px 28px rgba(66, 214, 255, 0.24);
+}
+
+.link-card a:hover,
+.link-card button:hover {
+  transform: translateY(-4px);
+  background: linear-gradient(135deg, #c05aff 0%, #39f3ff 100%);
+  box-shadow: 0 18px 40px rgba(66, 214, 255, 0.3);
+  filter: brightness(1.08);
+}
+
+.theme-toggle {
+  position: fixed;
+  top: 16px;
+  right: 16px;
+  z-index: 20;
+  padding: 10px 14px;
+  border-radius: 999px;
+  background: rgba(12, 8, 30, 0.96);
+  border: 1px solid rgba(115, 20, 217, 0.4);
+  color: #f7f3ff;
+  font-size: 0.95rem;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 12px 28px rgba(125, 91, 255, 0.22);
+  transition: transform 0.2s ease, background 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+}
+
+.theme-toggle:hover {
+  transform: translateY(-2px);
+  background: rgba(34, 18, 63, 0.98);
+  border-color: rgba(66, 214, 255, 0.6);
+}
+
+body.dark-theme {
+  background: #020004;
+  color: #f4f2ff;
+}
+
+body.dark-theme .container {
+  background: rgba(8, 5, 22, 0.95);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65);
+}
+
+body.dark-theme .profile-pic {
+  border-color: rgba(255, 116, 229, 0.9);
+}
+
+body.dark-theme h1,
+body.dark-theme p,
+body.dark-theme .link-card,
+body.dark-theme .link-card span,
+body.dark-theme .link-card a,
+body.dark-theme .link-card button {
+  color: #f4f2ff;
+}
+
+body.dark-theme .link-card {
+  background: rgba(8, 5, 22, 0.98);
+  border-color: rgba(255, 116, 229, 0.14);
+}
+
+body.dark-theme .link-card span {
+  color: #a48cff;
+}
+
+body.dark-theme .link-card a,
+body.dark-theme .link-card button {
+  background: linear-gradient(135deg, #7d3cff 0%, #22d9ff 100%);
+  box-shadow: 0 12px 24px rgba(34, 217, 255, 0.3);
+}
+
+body.dark-theme .link-card a:hover,
+body.dark-theme .link-card button:hover {
+  background: linear-gradient(135deg, #c05aff 0%, #39f3ff 100%);
+}
+  </style>
+</head>
+<body>
+  <button class="theme-toggle" id="themeToggleButton">🌙 dark mode</button>
+  <main class="container">
+    <img
+      class="profile-pic"
+      src="https://avatars.githubusercontent.com/u/12345678?v=4"
+      alt="Profile picture placeholder"
+    />
+    <h1>Advaith Kannan</h1>
+    <p>I am a ninth grader going to Glenelg High School who participates in robotics team, 27075 ByteForce.</p>
+
+    <div class="links">
+      <div class="link-card">
+        <span>gmail-@</span>
+        <button id="copyEmailButton" type="button">Email</button>
+      </div>
+      <div class="link-card">
+        <span>github-@</span>
+        <a href="https://github.com/advaithkannan729-ctrl" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </main>
+  <script>
+    const emailButton = document.getElementById('copyEmailButton');
+    const emailAddress = 'advaithkannan729@gmail.com';
+    const themeToggleButton = document.getElementById('themeToggleButton');
+
+    emailButton.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(emailAddress);
+        emailButton.textContent = 'Copied!';
+        setTimeout(() => {
+          emailButton.textContent = 'Email';
+        }, 1800);
+      } catch (error) {
+        console.error('Clipboard copy failed', error);
+        alert('Unable to copy email address.');
+      }
+    });
+
+    themeToggleButton.addEventListener('click', () => {
+      document.body.classList.toggle('dark-theme');
+      const isDark = document.body.classList.contains('dark-theme');
+      themeToggleButton.textContent = isDark ? '☀️ light mode' : '🌙 dark mode';
+    });
+  </script>
+</body>
+</html>
